@@ -15,7 +15,8 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       { source: "/guia-piscina-cristalina", destination: "/guia-piscina-cristalina/index.html" },
-      { source: "/guia-piscina-cristalina/", destination: "/guia-piscina-cristalina/index.html" },
+      { source: "/guia-piscina-cristalina/termos", destination: "/guia-piscina-cristalina/termos.html" },
+      { source: "/guia-piscina-cristalina/privacidade", destination: "/guia-piscina-cristalina/privacidade.html" },
     ];
   },
 
